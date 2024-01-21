@@ -14,7 +14,7 @@ Si ya tienes EssentialsX pero tienes la configuración por defecto en ingles, pu
  - [SpawnProtection](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/SpawnProtection)
  - [DeathMessages](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/DeathMessages)
  - [Duty](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Duty)
- - Teleport
+ - [Teleport](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Teleport)
  - Home
  - ItemBlock
  - Warps
