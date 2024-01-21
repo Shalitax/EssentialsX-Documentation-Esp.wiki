@@ -17,7 +17,7 @@ Puedes utilizar los siguientes archivos ya configurados para traducir el plugin
  - [Teleport](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Teleport)
  - [Home](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Home-TP)
  - [ItemBlock](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/ItemBlock)
- - Warps
+ - [Warps](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Warps)
  - BlockDamage
  - CheckLag
  - Stats
