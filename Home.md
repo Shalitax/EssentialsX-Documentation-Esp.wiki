@@ -1,6 +1,8 @@
-# Documentación EssentialsX (Español)
+**Documentación EssentialsX (Español)**
 
-## Comandos y funciones del plugin
+***
+
+**Comandos y funciones del plugin**
  - Kits
  - VoteDayNight
  - AutoClearConfig
@@ -29,13 +31,9 @@
  - SalvageModifier
  - AnnouncerConfig
  - CommandHelper
-## Indice
+
+***
+
+Indice
 
 - [Configuración y Traduccion](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Configuraci%C3%B3n-y-Traducciones)
-
-
-
-
-
-
-
