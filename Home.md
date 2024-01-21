@@ -1,9 +1,6 @@
-**Guía en español para el plugin EssentialsX.**
+# Documentación EssentialsX (Español)
 
-[Puede adquirir el plugin desde unturned store](https://unturnedstore.com/products/353)
-***
-**Comandos y funciones incluidos con el plugin:**
-
+## Comandos y funciones del plugin
  - Kits
  - VoteDayNight
  - AutoClearConfig
@@ -32,5 +29,13 @@
  - SalvageModifier
  - AnnouncerConfig
  - CommandHelper
+## Indice
 
-***
+- [Configuración y Traduccion](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Configuraci%C3%B3n-y-Traducciones)
+
+
+
+
+
+
+
