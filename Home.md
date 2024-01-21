@@ -1,6 +1,7 @@
 **Documentación EssentialsX (Español)**
 
 ***
+Puedes utilizar los siguientes archivos ya configurados para traducir el plugin.
 [Configuraciones traducidas](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Configuraci%C3%B3n-y-Traducciones)
 
 **Contenido:**
