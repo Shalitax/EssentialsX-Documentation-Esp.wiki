@@ -2,6 +2,7 @@
 **SpawnProtection**
 *** 
 Esta complemento crea una protección temporal cuando los jugadores aparezcan en el spawn. La protección durara hasta que el usuario se mueva o ejecute algún comando.
+
 **EssentialsX.configuration.xml**
 
       <SpawnProtectionConfiguration Enabled="true" VanishMode="true" ProtectionSeconds="10" ExpireOnExecuteCommand="false">
