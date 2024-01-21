@@ -240,7 +240,7 @@
     </Translations>
 ```
 
-# EnvyKits.en.translation.xml
+# Essentials_XBotClima.configuration.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Translations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -260,4 +260,20 @@
   <Translation Id="kit:delete" Value="El kit {0} ha sido removido" />
 </Translations>
 ```
+# Essentials_XBotClima.en.translation.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Translations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Translation Id="finishvote" Value="(color=#0d92f7)[BOT CLIMA](/color) Termino la votacion" />
+  <Translation Id="newvote" Value="(color=#0d92f7)[BOT CLIMA](/color) Se ha iniciado una nueva votacion. Escribe {0} en el chat" />
+  <Translation Id="waitingnewvote" Value="(color=#0d92f7)[BOT CLIMA](/color) Para iniciar una nueva votacion tienes que esperar {0} segundos" />
+  <Translation Id="voteinprocess" Value="(color=#0d92f7)[BOT CLIMA](/color) Ya hay un voto en progreso" />
+  <Translation Id="votenoexist" Value="(color=#0d92f7)[BOT CLIMA](/color) No existe el voto ingresado" />
+  <Translation Id="votelist" Value="(color=#0d92f7)[BOT CLIMA](/color) [{0}] - [{1}]" />
+  <Translation Id="voted" Value="(color=#0d92f7)[BOT CLIMA](/color) ¡Ya has votado. Espera unos momentos!" />
+  <Translation Id="voting" Value="(color=#0d92f7)[BOT CLIMA](/color) Han votado [{0}/{1}] para [{2}]" />
+  <Translation Id="voting_complete" Value="(color=#0d92f7)[BOT CLIMA](/color) La votacion fue un exito!" />
+</Translations>
+```
+
 **Puede reemplazar sus archivos de texto de su plugin para obtener la traducción al español.**
