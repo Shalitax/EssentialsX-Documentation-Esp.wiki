@@ -6,7 +6,7 @@ Esta función hace que los usuarios dentro del servidor no puedan ver el nombre 
 
      <NoNameConfig Enabled="false" Bypass="true" />
 
-**Configuragiones:**
+**Configuraciones:**
 
  - **Enabled="false"**  - Habilita o deshabilita el plugin.
  - **Bypass="true"** -  Si esta habilitado solo los administradores podrán ver el nombre de los jugadores.
