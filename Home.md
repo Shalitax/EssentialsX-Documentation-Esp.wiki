@@ -10,7 +10,7 @@
  - [AutoClearConfig](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AutoClearConfig)
  - [AntiSpam](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AntiSpam)
  - [NoName](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/NoName)
- - SpawnProtectionConfiguration
+ - SpawnProtection
  - DeathMessages 
  - Duty
  - Teleport
