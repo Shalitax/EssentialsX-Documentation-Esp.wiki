@@ -1,4 +1,4 @@
- 1. <b>/createkit [nombre] [tiempo] [permiso]</b> 
+ 1. <b>/createkit [nombre] [cooldown] [permiso]</b> 
 
 	Este comando te permite crear kits a partir de los items que tengas    en el inventario.
 
