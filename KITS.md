@@ -1,10 +1,8 @@
-#  KITS
-***
  1. <b>/createkit [nombre] [tiempo] [permiso]</b> 
 
 	Este comando te permite crear kits a partir de los items que tengas    en el inventario.
 
-	    Ejemplo: `/createkit inicio 300 kitpublico`
+	    Ejemplo: /createkit inicio 300 kitpublico
 
 	- Permiso: **createkit**
 
@@ -14,7 +12,7 @@
 
 	Este comando te permite eliminar un kit ya creado.
 
-		Ejemplo: `/deletekit inicio`
+		Ejemplo: /deletekit inicio
 	- Permiso: **deletekit**
 ***
 3.  <b> /kit [nombre]</b>
