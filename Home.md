@@ -8,7 +8,7 @@
  - [KITS](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/KITS)
  - [VoteDayNight](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/VoteDayNight-(Bot-Clima))
  - [AutoClearConfig](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AutoClearConfig)
- - AntiSpam
+ - [AntiSpam](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AntiSpam)
  - NoName
  - SpawnProtectionConfiguration
  - DeathMessages 
