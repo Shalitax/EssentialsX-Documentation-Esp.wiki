@@ -1,5 +1,6 @@
 # EssentialsX.configuration.xml
 
+```xml
     <?xml version="1.0" encoding="utf-8"?>
     <EnvyEssentialsPremiumConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
       <Image>https://i.imgur.com/WbrztLy.png</Image>
@@ -122,9 +123,9 @@
       </AnnouncerConfig>
       <RepairLogConfig Enabled="false" Interval="300" />
     </EnvyEssentialsPremiumConfiguration>
-
+```
 # EssentialsX.en.translation.xml
-
+```xml
     <?xml version="1.0" encoding="utf-8"?>
     <Translations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
       <Translation Id="player:not:found" Value="Usuario no encontrado o invalido" />
@@ -237,5 +238,5 @@
       <Translation Id="VAULT:novaults" Value="No tienes ningun vault disponible" />
       <Translation Id="VAULT:vaults" Value="Vaults Disponibles: {0}" />
     </Translations>
-
+```
 **Puede reemplazar sus archivos de texto de su plugin para obtener la traducción al español.**
