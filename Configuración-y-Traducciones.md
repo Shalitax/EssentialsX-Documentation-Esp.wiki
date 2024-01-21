@@ -239,4 +239,25 @@
       <Translation Id="VAULT:vaults" Value="Vaults Disponibles: {0}" />
     </Translations>
 ```
+
+# EnvyKits.en.translation.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Translations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Translation Id="kit:existe" Value="Ya existe el kit" />
+  <Translation Id="kit:list" Value="Kits Disponibles: {0}" />
+  <Translation Id="kit:noexiste" Value="No existe el kit {0}" />
+  <Translation Id="kit:create" Value="Has creado el kit {0}" />
+  <Translation Id="kit:give:admin" Value="Has recibido el kit {0} por el administrador" />
+  <Translation Id="kit:give" Value="Has obtenido el kit {0}" />
+  <Translation Id="kit:cooldown" Value="Tienes Que Esperar {0} segundos para volver usar el kit" />
+  <Translation Id="kit:nomoney" Value="No tienes suficiente dinero para comprar: {0}" />
+  <Translation Id="kit:exist" Value="Ya existe el kit" />
+  <Translation Id="kit:nokits" Value="No se han encontrado kits disponibles" />
+  <Translation Id="kit:notfound" Value="No existe el kit {0}" />
+  <Translation Id="kit:nopermissions" Value="No tienes suficientes permisos para utilizar los kits" />
+  <Translation Id="kit:nopermission" Value="No tienes suficientes permisos para utilizar este kit" />
+  <Translation Id="kit:delete" Value="El kit {0} ha sido removido" />
+</Translations>
+```
 **Puede reemplazar sus archivos de texto de su plugin para obtener la traducción al español.**
