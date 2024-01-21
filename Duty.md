@@ -1,6 +1,6 @@
 **Duty**
 *** 
-Permite que los usuarios que sean administradores puedan desactivase el modo admin temporalmente sin necesidar de volverselo a ingresar desde consola.
+Permite que los usuarios que sean administradores puedan desactivase el modo admin temporalmente y puedan activarlo nuevamente sin necesidad de hacerlo desde consola.
 
 **EssentialsX.configuration.xml**
 
