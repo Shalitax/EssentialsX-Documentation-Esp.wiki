@@ -13,7 +13,7 @@ Si ya tienes EssentialsX pero tienes la configuración por defecto en ingles, pu
  - [NoName](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/NoName)
  - [SpawnProtection](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/SpawnProtection)
  - [DeathMessages](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/DeathMessages)
- - Duty
+ - [Duty](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Duty)
  - Teleport
  - Home
  - ItemBlock
