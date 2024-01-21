@@ -7,7 +7,7 @@
 **Contenido:**
  - [KITS](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/KITS)
  - [VoteDayNight](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/VoteDayNight-(Bot-Clima))
- - AutoClearConfig
+ - [AutoClearConfig](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AutoClearConfig)
  - AntiSpam
  - NoName
  - SpawnProtectionConfiguration
