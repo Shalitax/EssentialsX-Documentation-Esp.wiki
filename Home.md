@@ -12,7 +12,7 @@ Si ya tienes EssentialsX pero tienes la configuración por defecto en ingles, pu
  - [AntiSpam](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/AntiSpam)
  - [NoName](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/NoName)
  - [SpawnProtection](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/SpawnProtection)
- - DeathMessages 
+ - [DeathMessages](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/DeathMessages)
  - Duty
  - Teleport
  - Home
