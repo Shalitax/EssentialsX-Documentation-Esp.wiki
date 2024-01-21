@@ -31,7 +31,7 @@ Permite crear zonas teletranspórtales dentro del servidor.
 	Este comando permite utilizar un warp.
 
 	    Ejemplo: /warp seattle
-	- Permiso: **warps**
+	- Permiso: **warp**
  3. <b>/warps</b> 
 
 	Este comando permite ver el listado de warps disponibles.
