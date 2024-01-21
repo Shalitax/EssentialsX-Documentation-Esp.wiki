@@ -1,11 +1,11 @@
 **VoteDayNight (Bot Clima)**
 *** 
 - Esta función permite que los usuarios del servidor puedan cambiar el
-   clima desde una votación. 
+   clima iniciando una votación. 
    
- - Cuando se realiza una votación se considera    un minimo del 50% de
+ - Cuando se realiza una votación se considera    un mínimo del 50% de
    los usuarios del servidor, es decir que se    necesitara la mitad de
-   los jugadores conectados para que puedan    realizar una votacion.
+   los jugadores conectados para que puedan    realizar una votación.
 
 **Comandos:**
 
