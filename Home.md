@@ -1,8 +1,6 @@
 **Documentación EssentialsX (Español)**
 
 ***
-Si ya tienes EssentialsX pero tienes la configuración por defecto en ingles, puedes copiar y pegar las configuraciones ya traducidas en tu servidor.
-
 [Configuraciones traducidas](https://github.com/Shalitax/EssentialsX-Documentation-Esp/wiki/Configuraci%C3%B3n-y-Traducciones)
 
 **Contenido:**
